@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #fff0f5, #e6e6fa);
+}
+
+#canvas-container {
+    width: 100vw;
+    height: 100vh;
+}
+
+#titulo {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 3em;
+    font-weight: bold;
+    color: #ff1493;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+    animation: pulso 2s infinite;
+    pointer-events: none;
+}
+
+@keyframes pulso {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+#mensaje {
+    position: absolute;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    max-width: 650px;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(255, 240, 245, 0.95), rgba(255, 228, 225, 0.95));
+    padding: 25px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+    border: 3px solid #ff69b4;
+    backdrop-filter: blur(10px);
+    pointer-events: none;
+}
+
+#mensaje p {
+    margin: 15px 0;
+    line-height: 1.7;
+}
+
+.intro {
+    font-size: 1.15em;
+    color: #6a1b9a;
+    font-weight: 500;
+}
+
+.disculpa {
+    font-size: 1.05em;
+    color: #d81b60;
+    font-style: italic;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #ff1493;
+}
+
+.deseo {
+    font-size: 1.2em;
+    color: #4a148c;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#instrucciones {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.95);
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 0.95em;
+    color: #333;
+    z-index: 50;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid #ff69b4;
+    font-weight: 600;
+    pointer-events: none;
+}
